@@ -234,6 +234,7 @@ export const QFEXPairRegistry: Record<string, AssetValues> = {
   "FTNT-USD": ArbiesAssets.FTNT,
   "PM-USD": ArbiesAssets.PM,
   "ZETA-USD": ArbiesAssets.ZETAGLOBAL,
+  "ACN-USD": ArbiesAssets.ACN,
 }
 
 const QfexApiUrl = "https://api.qfex.com";

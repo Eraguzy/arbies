@@ -346,6 +346,7 @@ export const ExtndPairRegistry: Record<string, AssetValues> = {
   "JIO-USD": ArbiesAssets.JIO,
   "BR-USD": ArbiesAssets.BR,
   "ANTHROP-USD": ArbiesAssets.ANTHROPIC,
+  "XTEN-USD": ArbiesAssets.XTEN,
 }
 
 // return extended's raw string from the local assetvalue
