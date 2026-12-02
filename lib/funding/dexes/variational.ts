@@ -585,6 +585,7 @@ export const VariPairRegistry: Record<string, AssetValues> = {
 	"PATH": ArbiesAssets.PATH,
 	"TEM": ArbiesAssets.TEM,
 	"SNPS": ArbiesAssets.SNPS,
+	"BYD": ArbiesAssets.BYD,
 }
 
 const VariApiUrl = "https://omni-client-api.prod.ap-northeast-1.variational.io";

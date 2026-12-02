@@ -497,6 +497,7 @@ export const ArbiesAssets = {
   ABNB: "ABNB",
   ABSI: "ABSI",
   ABVX: "ABVX",
+  ACN: "ACN",
   ADBE: "ADBE",
   ADEA: "ADEA",
   ADI: "ADI",
@@ -539,6 +540,7 @@ export const ArbiesAssets = {
   BUG: "BUG",
   BWET: "BWET",
   BX: "BX",
+  BYD: "BYD", // BYD Company Limited
   CAT: "CAT",
   CBRS: "CBRS",
   CCJ: "CCJ",
