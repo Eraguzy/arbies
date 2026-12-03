@@ -157,7 +157,6 @@ export const QFEXPairRegistry: Record<string, AssetValues> = {
   "PRE-USD": ArbiesAssets.PRE,
   "PRLB-USD": ArbiesAssets.PRLB,
   "PRME-USD": ArbiesAssets.PRME,
-  "PSNL-USD": ArbiesAssets.PSNL,
   "PURR-USD": ArbiesAssets.PURRDAT,
   "QCOM-USD": ArbiesAssets.QCOM,
   "QNT-USD": ArbiesAssets.QNT,
