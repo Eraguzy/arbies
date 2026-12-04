@@ -309,7 +309,6 @@ export const ExtndPairRegistry: Record<string, AssetValues> = {
   "AKE-USD": ArbiesAssets.AKE,
   "MARS-USD": ArbiesAssets.MARS,
   "DDOG-USD": ArbiesAssets.DDOG,
-  "PEP-USD": ArbiesAssets.PEP,
   "RGTI_24_5-USD": ArbiesAssets.RGTI,
   "TUT-USD": ArbiesAssets.TUT,
   "FTNT-USD": ArbiesAssets.FTNT,

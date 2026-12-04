@@ -69,6 +69,7 @@ export const RisexPairRegistry: Record<string, AssetValues> = {
 	"MSFT/USDC": ArbiesAssets.MSFT,
 	"ORCL/USDC": ArbiesAssets.ORCL,
 	"PLTR/USDC": ArbiesAssets.PLTR,
+	"NET/USDC": ArbiesAssets.NET,
 }
 
 const RisexApiUrl = "https://api.rise.trade/v1";
