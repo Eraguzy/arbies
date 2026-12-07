@@ -27,9 +27,7 @@ export const ParadexPairRegistry: Record<string, AssetValues> = {
   "GRAM-USD-PERP": ArbiesAssets.GRAM,
   "HYPE-USD-PERP": ArbiesAssets.HYPE,
   "INTC-USD-PERP": ArbiesAssets.INTC,
-  "JTO-USD-PERP": ArbiesAssets.JTO,
   "JUP-USD-PERP": ArbiesAssets.JUP,
-  "KAITO-USD-PERP": ArbiesAssets.KAITO,
   "kSHIB-USD-PERP": ArbiesAssets.SHIB,
   "kPEPE-USD-PERP": ArbiesAssets.PEPE,
   "LDO-USD-PERP": ArbiesAssets.LDO,
@@ -63,16 +61,15 @@ export const ParadexPairRegistry: Record<string, AssetValues> = {
   "US100-USD-PERP": ArbiesAssets.QQQ,
   "US500-USD-PERP": ArbiesAssets.SPY500,
   "VVV-USD-PERP": ArbiesAssets.VVV,
-  "WLFI-USD-PERP": ArbiesAssets.WLFI,
   "XAG-USD-PERP": ArbiesAssets.XAG,
   "XAU-USD-PERP": ArbiesAssets.XAU,
   "XCU-USD-PERP": ArbiesAssets.XCU,
   "XMR-USD-PERP": ArbiesAssets.XMR,
-  "XPL-USD-PERP": ArbiesAssets.XPL,
   "XPT-USD-PERP": ArbiesAssets.XPT,
   "XRP-USD-PERP": ArbiesAssets.XRP,
   "ZEC-USD-PERP": ArbiesAssets.ZEC,
   "ANT-USD-PERP": ArbiesAssets.ANTHROPIC,
+  "NET-USD-PERP": ArbiesAssets.NET,
 }
 
 // find key from value, return first elem
