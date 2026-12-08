@@ -157,7 +157,6 @@ export const QFEXPairRegistry: Record<string, AssetValues> = {
   "PRE-USD": ArbiesAssets.PRE,
   "PRLB-USD": ArbiesAssets.PRLB,
   "PRME-USD": ArbiesAssets.PRME,
-  "PSNL-USD": ArbiesAssets.PSNL,
   "PURR-USD": ArbiesAssets.PURRDAT,
   "QCOM-USD": ArbiesAssets.QCOM,
   "QNT-USD": ArbiesAssets.QNT,
@@ -235,6 +234,9 @@ export const QFEXPairRegistry: Record<string, AssetValues> = {
   "PM-USD": ArbiesAssets.PM,
   "ZETA-USD": ArbiesAssets.ZETAGLOBAL,
   "ACN-USD": ArbiesAssets.ACN,
+  "U-USD": ArbiesAssets.U,
+  "DOCU-USD": ArbiesAssets.DOCU,
+  "JD-USD": ArbiesAssets.JD,
 }
 
 const QfexApiUrl = "https://api.qfex.com";
