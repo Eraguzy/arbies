@@ -593,6 +593,7 @@ export const VariPairRegistry: Record<string, AssetValues> = {
 	"DDOG": ArbiesAssets.DDOG,
 	"EQT": ArbiesAssets.EQT,
 	"OXY": ArbiesAssets.OXY,
+	"NET": ArbiesAssets.NET,
 }
 
 const VariApiUrl = "https://omni-client-api.prod.ap-northeast-1.variational.io";
