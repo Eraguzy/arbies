@@ -2,7 +2,7 @@
 
 Live dashboard comparing perpetual futures funding rates across 10 decentralized exchanges, built to spot funding arbitrage opportunities at a glance.
 
-On perpetual futures, a hourly rate is paid between longs and shorts : this is called funding. The same asset often pays a different rate on two exchanges, meaning going long on one and short on the other collects the difference while staying market-neutral.
+On perpetual futures, a periodic rate is paid between longs and shorts : this is called funding. The same asset often pays a different rate on two exchanges, meaning going long on one and short on the other collects the difference while staying market-neutral.
 
 **Live:** [arbies.vercel.app](https://arbies.vercel.app)
 
