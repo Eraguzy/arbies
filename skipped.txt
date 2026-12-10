@@ -1,5 +1,18 @@
 01:
+- AAVEUSD.PRIME: same asset as AAVEUSD, AAVEUSD kept (bigger OI)
+- BNBUSD.PRIME: same asset as BNBUSD, BNBUSD kept (bigger OI)
+- BTCUSD.PRIME: same asset as BTCUSD, BTCUSD kept (bigger OI)
+- DOGEUSD.PRIME: same asset as DOGEUSD, DOGEUSD kept (bigger OI)
+- ETHUSD.PRIME: same asset as ETHUSD, ETHUSD kept (bigger OI)
+- HYPEUSD.PRIME: same asset as HYPEUSD, HYPEUSD kept (bigger OI)
+- LITUSD.PRIME: same asset as LITUSD, LITUSD kept (bigger OI)
+- NEARUSD.PRIME: same asset as NEARUSD, NEARUSD kept (bigger OI)
+- NVDAUSD.PRIME: same asset as NVDAUSD, NVDAUSD kept (equal OI, both 0)
+- SOLUSD.PRIME: same asset as SOLUSD, SOLUSD kept (bigger OI)
+- SUIUSD.PRIME: same asset as SUIUSD, SUIUSD kept (bigger OI)
 - TCGXUSD: unknown underlying (card games)
+- XRPUSD.PRIME: same asset as XRPUSD, XRPUSD kept (bigger OI)
+- ZECUSD.PRIME: same asset as ZECUSD, ZECUSD kept (bigger OI)
 
 Lighter:
 - US100: same index as QQQ, QQQ kept (bigger OI)
