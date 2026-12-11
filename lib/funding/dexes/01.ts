@@ -50,6 +50,17 @@ const ZoPairRegistry: Record<string, AssetValues> = {
 	"AEROUSD": ArbiesAssets.AERO,
 	"XMRUSD": ArbiesAssets.XMR,
 	"NVDAUSD": ArbiesAssets.NVDA,
+	"MSFTUSD.PRIME": ArbiesAssets.MSFT,
+	"AAPLUSD.PRIME": ArbiesAssets.AAPL,
+	"LINKUSD.PRIME": ArbiesAssets.LINK,
+	"AMDUSD.PRIME": ArbiesAssets.AMD,
+	"TSLAUSD.PRIME": ArbiesAssets.TSLA,
+	"GOOGLUSD.PRIME": ArbiesAssets.GOOGL,
+	"SPYUSD.PRIME": ArbiesAssets.SPY500,
+	"QQQUSD.PRIME": ArbiesAssets.QQQ,
+	"METAUSD.PRIME": ArbiesAssets.META,
+	"AMZNUSD.PRIME": ArbiesAssets.AMZN,
+	"MUUSD.PRIME": ArbiesAssets.MU,
 }
 
 const ZoApiUrl = "https://zo-mainnet.n1.xyz";
