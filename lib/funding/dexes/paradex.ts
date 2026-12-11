@@ -80,6 +80,7 @@ export const ParadexPairRegistry: Record<string, AssetValues> = {
   "LLY-USD-PERP": ArbiesAssets.LLY,
   "MRNA-USD-PERP": ArbiesAssets.MRNA,
   "PLTR-USD-PERP": ArbiesAssets.PLTR,
+  "SNDK-USD-PERP": ArbiesAssets.SNDK,
 }
 
 // find key from value, return first elem

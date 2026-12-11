@@ -218,6 +218,7 @@ export const LighterPairRegistry: Record<string, AssetValues> = {
   "NIGHT": ArbiesAssets.NIGHT,
   "PURRDAT": ArbiesAssets.PURRDAT,
   "TQQQ": ArbiesAssets.TQQQ,
+  "PFG": ArbiesAssets.PFG,
 }
 
 const LgtrApiUrl = "https://mainnet.zklighter.elliot.ai/api/v1";
