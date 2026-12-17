@@ -197,13 +197,11 @@ export const LighterPairRegistry: Record<string, AssetValues> = {
   "QNT": ArbiesAssets.QUANT,
   "QQQ": ArbiesAssets.QQQ,
   "EWY": ArbiesAssets.KOSPI,
-  "TUR30": ArbiesAssets.BIST30,
   "XTEN": ArbiesAssets.XTEN,
   "KIOXIA": ArbiesAssets.KIOXIA,
   "KORU": ArbiesAssets.KORU,
   "AAOI": ArbiesAssets.AAOI,
   "IREN": ArbiesAssets.IREN,
-  "ASELS": ArbiesAssets.ASELS,
   "AVGO": ArbiesAssets.AVGO,
   "BE": ArbiesAssets.BE,
   "GME": ArbiesAssets.GME,
@@ -218,6 +216,7 @@ export const LighterPairRegistry: Record<string, AssetValues> = {
   "NIGHT": ArbiesAssets.NIGHT,
   "PURRDAT": ArbiesAssets.PURRDAT,
   "TQQQ": ArbiesAssets.TQQQ,
+  "PFG": ArbiesAssets.PFG,
 }
 
 const LgtrApiUrl = "https://mainnet.zklighter.elliot.ai/api/v1";
