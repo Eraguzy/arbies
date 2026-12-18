@@ -116,7 +116,6 @@ export const HLPairRegistry: Record<string, AssetValues> = {
   "MOODENG": ArbiesAssets.MOODENG,
   "GRASS": ArbiesAssets.GRASS,
   "PURR": ArbiesAssets.PURR,
-  "PNUT": ArbiesAssets.PNUT,
   "XLM": ArbiesAssets.XLM,
   "SAND": ArbiesAssets.SAND,
   "IOTA": ArbiesAssets.IOTA,
