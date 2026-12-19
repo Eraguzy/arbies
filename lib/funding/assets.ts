@@ -25,7 +25,6 @@ export const ArbiesAssets = {
   AIA: "AIA",
   AIGENSYN: "AIGENSYN",
   AIOT: "AIOT",
-  AIOZ: "AIOZ",
   AIXBT: "AIXBT",
   AKE: "AKE",
   AKT: "AKT",
@@ -375,7 +374,6 @@ export const ArbiesAssets = {
   SONIC: "SONIC",
   SOON: "SOON",
   SOPH: "SOPH",
-  SOSO: "SOSO",
   SPELL: "SPELL",
   SPK: "SPK",
   SPX6900: "SPX6900", // memecoin !! not the index
