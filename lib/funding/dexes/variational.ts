@@ -28,7 +28,6 @@ export const VariPairRegistry: Record<string, AssetValues> = {
 	"AEVO": ArbiesAssets.AEVO,
 	"AGLD": ArbiesAssets.AGLD,
 	"AIOT": ArbiesAssets.AIOT,
-	"AIOZ": ArbiesAssets.AIOZ,
 	"AIXBT": ArbiesAssets.AIXBT,
 	"AKE": ArbiesAssets.AKE,
 	"AKT": ArbiesAssets.AKT,
@@ -441,8 +440,6 @@ export const VariPairRegistry: Record<string, AssetValues> = {
 	"SONIC": ArbiesAssets.SONIC,
 	"SONY": ArbiesAssets.SONY,
 	"SOON": ArbiesAssets.SOON,
-	"SOPHON": ArbiesAssets.SOPH,
-	"SOSO": ArbiesAssets.SOSO,
 	"SOXL": ArbiesAssets.SOXL,
 	"SOXS": ArbiesAssets.SOXS,
 	"SPCX": ArbiesAssets.SPCX,
@@ -590,6 +587,9 @@ export const VariPairRegistry: Record<string, AssetValues> = {
 	"JNJ": ArbiesAssets.JNJ,
 	"GEV": ArbiesAssets.GEV,
 	"IBIT": ArbiesAssets.IBIT,
+	"AGPU": ArbiesAssets.AGPU,
+	"APLD": ArbiesAssets.APLD,
+	"FRHC": ArbiesAssets.FRHC,
 }
 
 const VariApiUrl = "https://omni-client-api.prod.ap-northeast-1.variational.io";
