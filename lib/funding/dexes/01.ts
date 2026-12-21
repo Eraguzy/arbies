@@ -36,7 +36,6 @@ const ZoPairRegistry: Record<string, AssetValues> = {
 	"PUMPUSD": ArbiesAssets.PUMP,
 	"WLDUSD": ArbiesAssets.WLD,
 	"TAOUSD": ArbiesAssets.TAO,
-	"DOGEUSD": ArbiesAssets.DOGE,
 	"BNBUSD": ArbiesAssets.BNB,
 	"UNIUSD": ArbiesAssets.UNI,
 	"ONDOUSD": ArbiesAssets.ONDO,
@@ -79,6 +78,7 @@ const ZoPairRegistry: Record<string, AssetValues> = {
 	"TRXUSD.PRIME": ArbiesAssets.TRX,
 	"AVAXUSD.PRIME": ArbiesAssets.AVAX,
 	"BCHUSD.PRIME": ArbiesAssets.BCH,
+	"DOGEUSD.PRIME": ArbiesAssets.DOGE,
 }
 
 const ZoApiUrl = "https://zo-mainnet.n1.xyz";

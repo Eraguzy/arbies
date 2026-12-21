@@ -3,7 +3,7 @@
 - ARBUSD.PRIME: same asset as ARBUSD, ARBUSD kept (bigger OI)
 - BNBUSD.PRIME: same asset as BNBUSD, BNBUSD kept (bigger OI)
 - BTCUSD.PRIME: same asset as BTCUSD, BTCUSD kept (bigger OI)
-- DOGEUSD.PRIME: same asset as DOGEUSD, DOGEUSD kept (bigger OI)
+- DOGEUSD: same asset as DOGEUSD.PRIME, DOGEUSD.PRIME kept (bigger OI)
 - ENAUSD.PRIME: same asset as ENAUSD, ENAUSD kept (bigger OI)
 - ETHUSD.PRIME: same asset as ETHUSD, ETHUSD kept (bigger OI)
 - HYPEUSD.PRIME: same asset as HYPEUSD, HYPEUSD kept (bigger OI)
