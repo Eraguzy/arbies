@@ -146,7 +146,6 @@ export const LighterPairRegistry: Record<string, AssetValues> = {
   "CHIP": ArbiesAssets.CHIP,
   "OPENAI": ArbiesAssets.OPENAI,
   "STABLECOINX": ArbiesAssets.STABLECOINX,
-  "ANSEM": ArbiesAssets.ANSEM,
   "SOXL": ArbiesAssets.SOXL,
   "XIAOMI": ArbiesAssets.XIAOMI,
   "FOLKS": ArbiesAssets.FOLKS,
