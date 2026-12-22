@@ -162,7 +162,6 @@ export const HLPairRegistry: Record<string, AssetValues> = {
   "STBL": ArbiesAssets.STBL,
   "0G": ArbiesAssets["0G"],
   "HEMI": ArbiesAssets.HEMI,
-  "APEX": ArbiesAssets.APEX,
   "2Z": ArbiesAssets["2Z"],
   "ZEC": ArbiesAssets.ZEC,
   "MON": ArbiesAssets.MON,
