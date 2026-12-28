@@ -20,6 +20,9 @@ export const MeridianPairRegistry: Record<string, AssetValues> = {
   "XAGXAGUSD": ArbiesAssets.XAG,
   "SPYSPYUSD": ArbiesAssets.SPY500,
   "QQQQQQUSD": ArbiesAssets.QQQ,
+  "ANTANTUSD": ArbiesAssets.ANTHROPIC,
+  "NVDANVDAUSD": ArbiesAssets.NVDA,
+  "AAPLAAPLUSD": ArbiesAssets.AAPL,
 }
 
 const MeridianApiUrl = "https://api.meridian.xyz/v1";
