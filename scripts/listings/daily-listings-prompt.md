@@ -29,6 +29,7 @@ Fetch the lists and compute the comparison with a script, not by reading the res
 | RISEx | `GET https://api.rise.trade/v1/markets` | `data.markets[].config.name` | `active` is `true` and `reduce_only` is `false` |
 
 - On any dex, a market the API marks as reduce-only is not live, even when the table doesn't name the field.
+- Exception: keep Extended `EWY_24_5-USD` while it is reduce-only, even though the table filters it out.
 - A pair this table filters out is not live: don't add it to `skipped.txt`. It comes back by itself if the dex lists it again.
 - A dex in `AllDexes` but not in this table: find its markets endpoint in its file, use it, and say so under `Ambiguities`.
 - A request that fails, or a list that is empty after filtering: leave that dex untouched and say so under `Ambiguities`. Otherwise every pair of that dex would look delisted.
