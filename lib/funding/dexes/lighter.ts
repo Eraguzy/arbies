@@ -56,7 +56,6 @@ export const LighterPairRegistry: Record<string, AssetValues> = {
   "ONDO": ArbiesAssets.ONDO,
   "ZK": ArbiesAssets.ZK,
   "POPCAT": ArbiesAssets.POPCAT,
-  "APEX": ArbiesAssets.APEX,
   "TAO": ArbiesAssets.TAO,
   "ADA": ArbiesAssets.ADA,
   "LINK": ArbiesAssets.LINK,

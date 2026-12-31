@@ -76,6 +76,9 @@ export const RisexPairRegistry: Record<string, AssetValues> = {
 	"BB/USDC": ArbiesAssets.BB,
 	"SAMSUNG/USDC": ArbiesAssets.SAMSUNG,
 	"ALGO/USDC": ArbiesAssets.ALGO,
+	"UBER/USDC": ArbiesAssets.UBER,
+	"COIN/USDC": ArbiesAssets.COIN,
+	"TSMC/USDC": ArbiesAssets.TSMC,
 }
 
 const RisexApiUrl = "https://api.rise.trade/v1";
