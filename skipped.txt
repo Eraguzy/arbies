@@ -19,7 +19,7 @@
 - VVVUSD.PRIME: same asset as VVVUSD, VVVUSD kept (bigger OI)
 - WLDUSD.PRIME: same asset as WLDUSD, WLDUSD kept (bigger OI)
 - XRPUSD.PRIME: same asset as XRPUSD, XRPUSD kept (bigger OI)
-- ZECUSD.PRIME: same asset as ZECUSD, ZECUSD kept (bigger OI)
+- ZECUSD: same asset as ZECUSD.PRIME, ZECUSD.PRIME kept (bigger OI)
 
 Lighter:
 - US100: same index as QQQ, QQQ kept (bigger OI)

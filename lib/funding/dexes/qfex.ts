@@ -239,6 +239,8 @@ export const QFEXPairRegistry: Record<string, AssetValues> = {
   "JD-USD": ArbiesAssets.JD,
   "RBLX-USD": ArbiesAssets.RBLX,
   "APP-USD": ArbiesAssets.APP,
+  "API-USD": ArbiesAssets.API,
+  "CRL-USD": ArbiesAssets.CRL,
 }
 
 const QfexApiUrl = "https://api.qfex.com";
